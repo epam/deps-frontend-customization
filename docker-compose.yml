@@ -1,0 +1,21 @@
+version: "3.2"
+
+services:
+  deps_frontend_customization:
+    image: ${REPOSITORY_URL}/ci/frontend-customization:${CI_PIPELINE_ID:-1.0.0}
+    build:
+      context: .
+      dockerfile: ./etc/api/Dockerfile
+      args:
+        REPOSITORY_URL: "${REPOSITORY_URL}"
+    restart: 'no'
+    container_name: deps_frontend_customization
+    ports:
+      - 8083:8083
+    networks:
+      - deps-network
+
+networks:
+  deps-network:
+    external:
+      name: deps-network

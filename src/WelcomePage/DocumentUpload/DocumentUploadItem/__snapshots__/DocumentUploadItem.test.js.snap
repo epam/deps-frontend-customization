@@ -1,0 +1,77 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: DocumentUploadItem should render DocumentUploadCard 1`] = `
+<DocumentUploadItemstyles__DocumentUploadCard
+  size="small"
+>
+  <ForwardRef
+    bodyStyle={
+      Object {
+        "position": "relative",
+      }
+    }
+    size="small"
+    title={
+      <DocumentUploadItemstyles__DocumentTitle>
+        mockName.pdf
+      </DocumentUploadItemstyles__DocumentTitle>
+    }
+  >
+    <DocumentFileUploadList
+      deleteFile={[MockFunction]}
+      document={
+        Object {
+          "files": Array [
+            Object {
+              "name": "mockName.pdf",
+              "uid": "mockUID1",
+            },
+          ],
+          "isMessage": false,
+          "name": "mockName.pdf",
+          "uid": "mockUID1",
+        }
+      }
+      documentUploadState={
+        Object {
+          "files": Object {
+            "mockUID1": 100,
+          },
+          "status": "SUCCESS",
+        }
+      }
+      files={
+        Array [
+          Object {
+            "name": "mockName.pdf",
+            "uid": "mockUID1",
+          },
+        ]
+      }
+      size="small"
+      uploading={false}
+    />
+    <DocumentUploadItemstyles__DocumentUploadStatus>
+      <DocumentUploadItemstyles__Centered>
+        <CheckCircleIcon />
+        <span>
+          The document was uploaded successfully.
+        </span>
+      </DocumentUploadItemstyles__Centered>
+    </DocumentUploadItemstyles__DocumentUploadStatus>
+  </ForwardRef>
+</DocumentUploadItemstyles__DocumentUploadCard>
+`;
+
+exports[`Component: DocumentUploadItem should render Failed Status in case props.uploadStatus!==SUCCESS 1`] = `
+<DocumentUploadItemstyles__DocumentUploadStatus>
+  <DocumentUploadItemstyles__Centered>
+    <React.Fragment>
+      <CloseCircleIcon />
+      <span>
+        Something went wrong during uploading. Please, try again.
+      </span>
+    </React.Fragment>
+  </DocumentUploadItemstyles__Centered>
+</DocumentUploadItemstyles__DocumentUploadStatus>
+`;

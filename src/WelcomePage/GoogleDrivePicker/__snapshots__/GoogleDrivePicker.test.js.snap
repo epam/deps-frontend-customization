@@ -1,0 +1,27 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Container: GoogleDrivePicker should render correctly 1`] = `
+<Fragment>
+  <StorageButton
+    icon={<GoogleDriveIcon />}
+    isActive={true}
+    onClick={[Function]}
+    storageName="Google drive"
+  />
+  <GoogleDrivePickerstyles__DocumentsTable>
+    <StorageUploadFile
+      file={
+        Object {
+          "id": "id",
+          "mimeType": "application/pdf",
+          "name": "name.pdf",
+          "sizeBytes": 123,
+        }
+      }
+      key="id"
+      removeFile={[Function]}
+      uploading={false}
+    />
+  </GoogleDrivePickerstyles__DocumentsTable>
+</Fragment>
+`;

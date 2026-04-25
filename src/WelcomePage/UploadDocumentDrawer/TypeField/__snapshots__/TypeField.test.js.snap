@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: TypeField should render correctly 1`] = `
+<TypeFieldstyles__FieldWrapper>
+  <TypeFieldstyles__FieldLabel>
+    TYPE
+  </TypeFieldstyles__FieldLabel>
+  <TypeFieldstyles__StyledSelect
+    onChange={[Function]}
+    options={
+      Array [
+        Object {
+          "label": "FirstName",
+          "value": "FirstName",
+        },
+        Object {
+          "label": "SecondName",
+          "value": "SecondName",
+        },
+        Object {
+          "label": "ThirdName",
+          "value": "ThirdName",
+        },
+      ]
+    }
+    placeholder="Select Document Type"
+    value="FirstName"
+  />
+</TypeFieldstyles__FieldWrapper>
+`;

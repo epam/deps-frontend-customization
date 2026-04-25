@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: GlobalMenuTrigger should render correctly 1`] = `
+<GlobalMenustyles__Trigger
+  id="global_menu_toggle"
+>
+  <ForwardRef(MenuOutlined) />
+</GlobalMenustyles__Trigger>
+`;

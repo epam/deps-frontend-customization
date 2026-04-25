@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: DocumentUploadList should render DocumentsTable and AddDocumentsButton 1`] = `
+<DocumentUploadListstyles__DocumentsTable
+  size="small"
+>
+  <DocumentUploadItem
+    deleteFile={[Function]}
+    document={
+      Object {
+        "files": Array [
+          Object {
+            "name": "mockFileName1",
+            "uid": "mockUIDFile1",
+          },
+        ],
+        "name": "date - mockDocumentName1.pdf",
+        "uid": "mockUIDFile1",
+      }
+    }
+    documentUploadState={
+      Object {
+        "files": Object {
+          "mockUIDFile1": 90,
+        },
+        "status": "PENDING",
+      }
+    }
+    key="mockUIDFile1"
+    size="small"
+    uploadStatus="PENDING"
+    uploading={false}
+  />
+</DocumentUploadListstyles__DocumentsTable>
+`;

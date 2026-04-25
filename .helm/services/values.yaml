@@ -1,0 +1,152 @@
+# Default values for deps-frontend-customization.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+# Secrets declaration
+# Precreate them before deploying
+#kubectl create secret generic frontend-secret \
+# --from-literal=file-storage-external-url='<FRONTEND_URL/api/v1/storage/file>' \
+# --from-literal=backend-url='<FRONTEND_URL/api>' \
+# --from-literal=tables-url='<FRONTEND_URL/api/tables>' \
+# --from-literal=corleone-url='<FRONTEND_URL/api/corleone>' \
+# --from-literal=ocr-url='<FRONTEND_URL/api/ocr>' \
+# --from-literal=keycloak-url='<KEYCLOAK_URL/auth/realms/"name-realm-auth-keycloak">' \
+# --from-literal=sentry-dsn='<SENTRY_DSN>'
+#
+#kubectl create secret generic cypress-secret \
+# --from-literal=base-url='<base-url>' \
+# --from-literal=keycloak-root='<keycloak-root>' \
+# --from-literal=keycloak-realm='<keycloak-realm>' \
+# --from-literal=keycloak-client-id='<keycloak-client-id>' \
+# --from-literal=keycloak-user='<keycloak-user>' \
+# --from-literal=keycloak-password='<keycloak-password>'
+
+secrets:
+  frontend_custom_url:
+    secretName: frontend-custom-url
+  deps_frontend_customization:
+    secretName: deps-frontend-customization
+
+helm_logs_job:
+  serviceAccountName: gitlab-ci
+  image:
+    path: "/base/kubernetes-helm"
+    pullPolicy: IfNotPresent
+    tag: "0.1.1"
+  resources: {}
+
+replicaCount: 1
+
+registry: ""
+env: ""
+
+image:
+  path: /deps-dev-x01/deps-frontend-customization
+  pullPolicy: IfNotPresent
+  # Overrides the image tag whose default is the chart appVersion.
+  tag: ""
+
+imagePullSecrets: artifactory
+nameOverride: ""
+fullnameOverride: ""
+
+podAnnotations: {}
+
+#podSecurityContext: {}
+# fsGroup: 2000
+
+securityContext: {}
+  # capabilities:
+  #   drop:
+  #   - ALL
+  # readOnlyRootFilesystem: true
+  # runAsNonRoot: true
+  # runAsUser: 1000
+
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 1000
+  runAsGroup: 1000
+
+service:
+  type: ClusterIP
+  #  type: NodePort
+  port: 8083
+#  nodePort: 31313
+
+
+resources: {}
+  # We usually recommend not to specify default resources and to leave this as a conscious
+  # choice for the user. This also increases chances charts run on environments with little
+  # resources, such as Minikube. If you do want to specify resources, uncomment the following
+  # lines, adjust them as necessary, and remove the curly braces after 'resources:'.
+  # limits:
+  #   cpu: 100m
+  #   memory: 100Mi
+  # requests:
+  #   cpu: 80m
+  #   memory: 50Mi
+
+nodeSelector: {}
+
+tolerations: []
+
+affinity: {}
+
+settings: {}
+
+helm:
+  helm_logs_job_enabled: false
+
+csi:
+  csi_default_name: deps-frontend-customization
+  vault_namespace: 'k8s-dev'
+  roleName: 'k8s-dev'
+  vaultKubernetesMountPath: 'kubernetes-dev'
+
+secrets_location:
+  secrets_default_path: "/mnt/secrets-store"
+
+service_account:
+  serviceAccountName: 'deps-develop'
+
+azure_kv_settings:
+  keyvaultName: ""
+  tenantId: ""
+  userAssignedIdentityID: ""
+  resourceGroup: ""
+  subscriptionId: ""
+
+vault_settings:
+  enabled: false
+  hashicorp_vault: false
+  azure_key_vault: false
+  gcp_secret_manager: false
+  aws_secret_manager: false
+  aws_secret_manager_region: ''
+
+vault_enabled:
+  env:
+  - name: BASE_URL
+    valueFrom:
+      secretKeyRef:
+        name: deps-frontend-customization
+        key: frontend-base-url
+  - name: CUSTOMIZATION_URL
+    valueFrom:
+      secretKeyRef:
+        name: deps-frontend-customization
+        key: frontend-custom-url
+
+vault_disabled:
+  env:
+  - name: BASE_URL
+    valueFrom:
+      secretKeyRef:
+        name: frontend-custom-url
+        key: frontend-base-url
+  - name: CUSTOMIZATION_URL
+    valueFrom:
+      secretKeyRef:
+        name: frontend-custom-url
+        key: frontend-custom-url

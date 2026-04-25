@@ -1,0 +1,7 @@
+#apiVersion: v1
+#kind: ConfigMap
+#metadata:
+#  name: frontend-configmap
+#  labels:
+#    \{\{- include "deps-frontend-customization.labels" . | nindent 4 }}
+#data:

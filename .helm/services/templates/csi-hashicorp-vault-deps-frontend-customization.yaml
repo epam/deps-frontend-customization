@@ -1,0 +1,31 @@
+{{- if .Values.vault_settings.hashicorp_vault }}
+apiVersion: secrets-store.csi.x-k8s.io/v1
+kind: SecretProviderClass
+metadata:
+  name: {{ .Values.csi.csi_default_name }}
+spec:
+  provider: vault
+  secretObjects:
+  - data:
+    - key: frontend-base-url
+      objectName: frontend-base-url
+    - key: frontend-custom-url
+      objectName: frontend-custom-url     
+    secretName: {{ .Values.secrets.deps_frontend_customization.secretName }}
+    type: Opaque
+  parameters:
+    roleName: {{ .Values.csi.roleName }}
+    vaultAddress: "localhost:8200"
+    vaultNamespace: "bss-dev/epm-deps"
+    vaultSkipTLSVerify: "true"
+    #vaultCACertPath: /csi/mock_issuing.pem
+    vaultKubernetesMountPath: {{ .Values.csi.vaultKubernetesMountPath }}
+    objects: |
+      - objectName: "frontend-base-url"
+        secretPath: "{{ .Values.csi.vault_namespace }}/data/deps-frontend-customization/frontend-custom-url"
+        secretKey: "frontend-base-url"
+
+      - objectName: "frontend-custom-url"
+        secretPath: "{{ .Values.csi.vault_namespace }}/data/deps-frontend-customization/frontend-custom-url"
+        secretKey: "frontend-custom-url"
+{{- end }}

@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: Autocomplete should render correct layout according to props 1`] = `
+<ForwardRef(AutoComplete)
+  allowClear={true}
+  notFoundContent="not Found Content mock"
+  onChange={[Function]}
+  onSearch={[Function]}
+  onSelect={[MockFunction]}
+  options={
+    Array [
+      Object {
+        "label": "mock label",
+        "value": "mockValue",
+      },
+    ]
+  }
+  style={
+    Object {
+      "width": 250,
+    }
+  }
+  value=""
+/>
+`;

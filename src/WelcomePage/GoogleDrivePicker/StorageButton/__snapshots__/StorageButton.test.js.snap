@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: StorageButton should render correctly 1`] = `
+<StorageButtonstyles__StyledButton
+  onClick={[MockFunction]}
+>
+  <StorageButtonstyles__LogoWrapper>
+    <span />
+  </StorageButtonstyles__LogoWrapper>
+  name
+  <StorageButtonstyles__IconWrapper>
+    <ForwardRef(ArrowRightOutlined) />
+  </StorageButtonstyles__IconWrapper>
+</StorageButtonstyles__StyledButton>
+`;

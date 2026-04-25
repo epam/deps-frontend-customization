@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Components: ActionsMenu should render corretly 1`] = `
+<Dropdown
+  disabled={false}
+  mouseEnterDelay={0.15}
+  mouseLeaveDelay={0.1}
+  overlay={
+    <Menu>
+      <MenuItem>
+        <Button
+          disabled={false}
+          onClick={[MockFunction]}
+          type="text"
+        >
+          mockAction
+        </Button>
+      </MenuItem>
+    </Menu>
+  }
+  trigger={
+    Array [
+      "click",
+    ]
+  }
+>
+  <Button
+    icon={<ForwardRef(EllipsisOutlined) />}
+  />
+</Dropdown>
+`;

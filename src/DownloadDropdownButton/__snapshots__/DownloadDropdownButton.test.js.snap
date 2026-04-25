@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: DownloadDropdownButton should render correctly if correct documentType is provided 1`] = `
+<DownloadDropdownButtonstyles__StyledButton
+  onClick={[Function]}
+>
+  Export
+</DownloadDropdownButtonstyles__StyledButton>
+`;

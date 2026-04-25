@@ -1,0 +1,8 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: UserGuideDownloadButton should render correctly 1`] = `
+<UserGuideDownloadButtonstyles__StyledButton
+  onClick={[Function]}
+  type="text"
+/>
+`;

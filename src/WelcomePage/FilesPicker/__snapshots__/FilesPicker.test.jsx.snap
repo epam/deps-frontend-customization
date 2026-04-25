@@ -1,0 +1,50 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: FilesPicker should render dragger and pass correct props 1`] = `
+<Dragger
+  beforeUpload={[Function]}
+  className="css class"
+  disabled={false}
+  multiple={true}
+  showUploadList={false}
+>
+  <p
+    className="ant-upload-drag-icon"
+  />
+  <p
+    className="ant-upload-text"
+  >
+    Click or drag and drop to select documents
+  </p>
+  <p
+    className="ant-upload-hint"
+  >
+    Supported formats: .jpg,.jpeg,.png,.pdf
+  </p>
+</Dragger>
+`;
+
+exports[`Component: FilesPicker should render upload button and pass correct props 1`] = `
+<Upload
+  accept=".jpg, .jpeg, .png, .pdf"
+  action=""
+  beforeUpload={[Function]}
+  className="css class"
+  data={Object {}}
+  directory={false}
+  disabled={false}
+  listType="text"
+  multiple={true}
+  showUploadList={false}
+  supportServerRender={true}
+  type="select"
+>
+  <Button
+    disabled={false}
+    title="Supported formats: .jpg,.jpeg,.png,.pdf"
+  >
+    <UploadFilledIcon />
+    Click or drag and drop to select documents
+  </Button>
+</Upload>
+`;

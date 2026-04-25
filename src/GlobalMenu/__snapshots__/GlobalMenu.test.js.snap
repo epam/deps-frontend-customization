@@ -1,0 +1,3 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: GlobalMenu should render correctly if script have loaded successfully 1`] = `<GlobalMenuTrigger />`;

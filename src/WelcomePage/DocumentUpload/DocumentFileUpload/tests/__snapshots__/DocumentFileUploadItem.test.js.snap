@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: DocumentFileUploadItem should render ListItem with correct props 1`] = `
+<DocumentFileUploadItemstyles__ListItem
+  actions={
+    Array [
+      <DocumentFileUploadItemstyles__StyledButton
+        disabled={false}
+        onClick={[Function]}
+      >
+        Remove
+      </DocumentFileUploadItemstyles__StyledButton>,
+    ]
+  }
+>
+  <DocumentFileUploadItemstyles__ListMeta
+    avatar={
+      <Avatar
+        shape="circle"
+        size="default"
+      >
+        <DocumentFileUploadItemstyles__FileIcon>
+          <FileImageIcon />
+        </DocumentFileUploadItemstyles__FileIcon>
+      </Avatar>
+    }
+    description="74 KB"
+    title={
+      <span
+        title="mockName.pdf"
+      >
+        mockName.pdf
+      </span>
+    }
+  />
+  <DocumentFileUploadItemstyles__ListContent>
+    <Progress
+      percent={90}
+      showInfo={true}
+      size="default"
+      strokeLinecap="round"
+      trailColor={null}
+      type="line"
+    />
+  </DocumentFileUploadItemstyles__ListContent>
+</DocumentFileUploadItemstyles__ListItem>
+`;

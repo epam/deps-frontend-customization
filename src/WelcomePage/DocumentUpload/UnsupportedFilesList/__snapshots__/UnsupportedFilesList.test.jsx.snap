@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: UnsupportedFilesList should render expanded layout and remove button on click 1`] = `
+<Component
+  theme={Object {}}
+>
+  mockFilename1 and 1 more selected documents are not compatible.
+  <br />
+  <UnsupportedFilesListstyles__StyledList
+    dataSource={
+      Array [
+        "mockFilename2",
+      ]
+    }
+    renderItem={[Function]}
+  />
+</Component>
+`;
+
+exports[`Component: UnsupportedFilesList should render message and a button when given several files 1`] = `
+<Component
+  theme={Object {}}
+>
+  mockFilename1 and 1 more selected documents are not compatible.
+  <br />
+  <UnsupportedFilesListstyles__ButtonLink
+    onClick={[Function]}
+    type="text"
+  >
+    Show Files
+  </UnsupportedFilesListstyles__ButtonLink>
+</Component>
+`;
+
+exports[`Component: UnsupportedFilesList should render only message when given one file 1`] = `"File mockFilename has unsupported format!"`;

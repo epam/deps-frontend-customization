@@ -1,0 +1,20 @@
+include:
+  - project: 'epm-deps/deps-pipelines'
+    ref: 0.8.6
+    file: '/shared/python.gitlab-ci.yml'
+  - local: frontend_custom.gitlab-ci.yml 
+
+stages:
+  - build
+  - tests
+  - deploy
+
+ci:
+  stage: tests
+  needs: ["build"]
+  script:
+    - echo "Done"
+
+helmlint:
+  script:
+    - echo "Done"

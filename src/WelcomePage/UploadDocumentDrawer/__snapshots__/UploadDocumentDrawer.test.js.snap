@@ -1,0 +1,68 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: UploadDocumentDrawer should render correctly 1`] = `
+<UploadDocumentDrawerstyles__StyledDrawer
+  closable={false}
+  destroyOnClose={true}
+  footer={null}
+  onClose={[Function]}
+  title={
+    <UploadDocumentDrawerstyles__DrawerHeaderWrapper>
+      <CloudIcon />
+      Upload document
+    </UploadDocumentDrawerstyles__DrawerHeaderWrapper>
+  }
+  visible={true}
+  width="45rem"
+>
+  <TypeField
+    selectedDocumentType={null}
+    setSelectedDocumentType={[Function]}
+    types={
+      Array [
+        DocumentType {
+          "code": "BankChecks",
+          "extractionType": "ml",
+          "name": "Bank Checks",
+        },
+        DocumentType {
+          "code": "Invoice",
+          "extractionType": "ml",
+          "name": "Invoice",
+        },
+        DocumentType {
+          "code": "8606",
+          "extractionType": "template",
+          "name": "8606",
+        },
+        DocumentType {
+          "code": "TaxExemptionForm",
+          "extractionType": "template",
+          "name": "Tax Exemption Form",
+        },
+      ]
+    }
+  />
+  <DocumentUpload
+    api={
+      Object {
+        "createSession": [MockFunction],
+        "runPipeline": [MockFunction],
+        "uploadDocument": [MockFunction],
+        "uploadFiles": [MockFunction],
+      }
+    }
+    documentType={null}
+    goTo={[MockFunction]}
+    notifications={
+      Object {
+        "error": [MockFunction],
+        "progress": [MockFunction],
+        "success": [MockFunction],
+        "warning": [MockFunction],
+      }
+    }
+    onUpload={[Function]}
+  />
+</UploadDocumentDrawerstyles__StyledDrawer>
+`;

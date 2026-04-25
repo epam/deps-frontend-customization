@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: DocumentStorages should render correctly 1`] = `
+<Fragment>
+  <DocumentStoragesstyles__StyledButton
+    disabled={true}
+    key="Salesforce"
+  >
+    <DocumentStoragesstyles__LogoWrapper>
+      <SalesforceIcon />
+    </DocumentStoragesstyles__LogoWrapper>
+    Salesforce
+    <DocumentStoragesstyles__IconWrapper>
+      <ForwardRef(ArrowRightOutlined) />
+    </DocumentStoragesstyles__IconWrapper>
+  </DocumentStoragesstyles__StyledButton>
+  <DocumentStoragesstyles__StyledButton
+    disabled={true}
+    key="OneDrive"
+  >
+    <DocumentStoragesstyles__LogoWrapper>
+      <OneDriveIcon />
+    </DocumentStoragesstyles__LogoWrapper>
+    OneDrive
+    <DocumentStoragesstyles__IconWrapper>
+      <ForwardRef(ArrowRightOutlined) />
+    </DocumentStoragesstyles__IconWrapper>
+  </DocumentStoragesstyles__StyledButton>
+  <DocumentStoragesstyles__StyledButton
+    disabled={true}
+    key="Email"
+  >
+    <DocumentStoragesstyles__LogoWrapper>
+      <EmailIcon />
+    </DocumentStoragesstyles__LogoWrapper>
+    Email
+    <DocumentStoragesstyles__IconWrapper>
+      <ForwardRef(ArrowRightOutlined) />
+    </DocumentStoragesstyles__IconWrapper>
+  </DocumentStoragesstyles__StyledButton>
+</Fragment>
+`;

@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: StartTourButton should render correct layout 1`] = `
+<StartTourButtonstyles__StyledButton
+  onClick={[Function]}
+  type="text"
+>
+  Start Tour
+</StartTourButtonstyles__StyledButton>
+`;

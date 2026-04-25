@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Component: DocumentUpload should render DocumentUpload Upload with correct props 1`] = `
+<DocumentUploadstyles__UploadWrapper>
+  <DocumentUploadstyles__StyledFilesPicker
+    accept=".jpg, .jpeg, .png, .pdf"
+    description="Supported formats: .jpg, .jpeg, .png, .pdf"
+    disabled={false}
+    getMime={[Function]}
+    icon={<PlusCircleFilledIcon />}
+    iconForDraggerUpload={
+      <DocumentUploadstyles__StyledButton>
+        <UploadFilledIcon />
+        Upload from your device
+      </DocumentUploadstyles__StyledButton>
+    }
+    maxFileSize={100}
+    notifyProgress={[MockFunction]}
+    onFileSizeValidationFailed={[Function]}
+    onFilesSelected={[Function]}
+    onFilesValidationFailed={[Function]}
+    text="or drag file here"
+    type="dragger"
+  />
+  <DocumentUploadstyles__UploadFilesList>
+    <DocumentUploadList
+      disabled={false}
+      documents={Array []}
+      onDocumentsChange={[Function]}
+      size="small"
+      uploadState={Object {}}
+      uploading={false}
+    />
+  </DocumentUploadstyles__UploadFilesList>
+  <DocumentUploadstyles__StoragesWrapper>
+    <GoogleDrivePicker
+      files={Array []}
+      onFileValidationFailed={[Function]}
+      onSizeValidationFailed={[Function]}
+      setFiles={[Function]}
+    />
+    <DocumentStorages />
+  </DocumentUploadstyles__StoragesWrapper>
+  <DocumentUploadstyles__UploadFooter>
+    <DocumentUploadstyles__SubmitButton
+      disabled={true}
+      onClick={[Function]}
+      type="primary"
+    >
+      Submit
+    </DocumentUploadstyles__SubmitButton>
+  </DocumentUploadstyles__UploadFooter>
+</DocumentUploadstyles__UploadWrapper>
+`;

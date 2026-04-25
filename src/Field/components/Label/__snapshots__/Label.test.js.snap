@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Components: Label should render correctly 1`] = `
+<Labelstyles__StyledLabel>
+  <span>
+    mockLabel
+    :
+  </span>
+</Labelstyles__StyledLabel>
+`;
